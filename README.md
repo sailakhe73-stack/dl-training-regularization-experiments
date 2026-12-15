@@ -25,8 +25,8 @@ A Python-based deep learning project that explores training and regularization t
 
 ## Dependencies
 
-- `numpy`
-- `matplotlib`
+- `numpy`(library)
+- `matplotlib`(library)
 
 ## Results Summary
 
