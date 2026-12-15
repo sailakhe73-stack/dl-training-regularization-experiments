@@ -6,7 +6,7 @@ A Python-based deep learning project that explores training and regularization t
 
 - **What It Is**
   - A Python-based deep learning project that explores different neural network training and regularization techniques.
-  - Developed using `NumPy` and `Matplotlib` to implement experiments, analyze training behavior, and visualize results.
+  - Developed using `NumPy` and `Matplotlib` libraries to implement experiments, analyze training behavior, and visualize results.
   - Focuses on optimization, loss reduction, overfitting prevention, and model generalization.
 
 - **What It Does**
